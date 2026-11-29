@@ -1,7 +1,6 @@
 # Dependencies
 node_modules/
 package-lock.json
-yarn.lock
 
 # Build output
 dist/
@@ -9,7 +8,6 @@ build/
 tsconfig.tsbuildinfo
 
 # Environment variables
-.env
 
 # Database
 *.db
@@ -17,7 +15,6 @@ tsconfig.tsbuildinfo
 *.sqlite3
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -31,3 +28,4 @@ Thumbs.db
 logs/
 *.log
 npm-debug.log*
+config.bat
