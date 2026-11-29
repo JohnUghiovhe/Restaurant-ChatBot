@@ -4,13 +4,13 @@
   "description": "Restaurant chatbot that lets customers browse the menu, place orders, and pay online.",
   "main": "dist/main.js",
   "scripts": {
-    "build": "npx nest build",
+    "build": "node init && npx nest build",
     "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
-    "start": "npx nest start",
-    "start:dev": "npx nest start --watch",
-    "start:debug": "npx nest start --debug --watch",
-    "start:prod": "node dist/main",
-    "dev:nodemon": "nodemon --watch src --ext ts,json --ignore dist --ignore \"*.db\" --exec \"npx ts-node src/main.ts\""
+    "start": "node init && npx nest start",
+    "start:dev": "node init && npx nest start --watch",
+    "start:debug": "node init && npx nest start --debug --watch",
+    "start:prod": "node init && node dist/main",
+    "dev:nodemon": "node init && nodemon --watch src --ext ts,json --ignore dist --ignore \"*.db\" --exec \"npx ts-node src/main.ts\""
   },
   "keywords": [],
   "author": "",
@@ -25,6 +25,7 @@
     "class-transformer": "^0.5.1",
     "class-validator": "^0.14.3",
     "dotenv": "^17.2.3",
+    "node-fetch": "^3.3.2",
     "nodemon": "^3.1.11",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.2",
